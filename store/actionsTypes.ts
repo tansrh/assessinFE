@@ -1,0 +1,7 @@
+const actions = {
+    SET_ASSESSMENTS: 'SET_ASSESSMENTS',
+    ADD_ASSESSMENT: 'ADD_ASSESSMENT',
+    SET_SELECTED_ASSESSMENT: 'SET_SELECTED_ASSESSMENT',
+}
+
+export default actions;
